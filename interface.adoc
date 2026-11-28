@@ -1407,7 +1407,7 @@ ____
 Макет UI-01. Три состояния одного экрана: список с ожиданием и
 офлайн-устройством, отказ «нет подтверждения» и нет связи с узлом.
 
-image:vertopal_e4dd892059614a72984bbfaa4b011b5e/media/image1.png[image,width=672,height=334]
+image:docs/images/image.png[image]
 
 Что закрыто
 
