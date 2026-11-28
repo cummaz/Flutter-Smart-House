@@ -378,4 +378,4 @@ ____
 image::../images/control.png[Скриншот]
 image::../images/control1.png[Скриншот]
 image::../images/tobe_life_cycle.png[Скриншот]
-image::../images/tobe_life_er_diagram.png[Скриншот]
+image::../images/to_be_er_diagram.png[Скриншот]
