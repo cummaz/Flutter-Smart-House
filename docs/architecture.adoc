@@ -120,25 +120,25 @@
 |Требование
 |Архитектурное решение
 
-|xref:requirements.adoc#BR-01[BR-01]
+|[BR-01]
 |Собственное приложение без зависимости от мессенджеров.
 
-|xref:requirements.adoc#UR-01[UR-01]
+|[UR-01]
 |Список устройств и управление одной командой.
 
-|xref:requirements.adoc#FR-01[FR-01], xref:requirements.adoc#FR-02[FR-02]
+|[FR-01], [FR-02]
 |Подтверждение состояния самим устройством.
 
-|xref:requirements.adoc#FR-03[FR-03], xref:requirements.adoc#FR-04[FR-04]
+|[FR-03], [FR-04]
 |Контроль доступности и времени ожидания ответа.
 
-|xref:requirements.adoc#FR-06[FR-06]
+|[FR-06]
 |Проверка прав перед выполнением команды.
 
-|xref:requirements.adoc#FR-07[FR-07]
+|[FR-07]
 |Блокировка управления при потере связи.
 
-|xref:requirements.adoc#C-01[C-01]
+|[C-01]
 |Отсутствие открытых входящих портов.
 |===
 
