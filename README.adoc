@@ -70,3 +70,6 @@ Flutter-Smart-House/
 |https://cummaz.github.io/Flutter-Smart-House/models/models.html[Открыть]
 |===
 
+== Результаты сборки
+* https://cummaz.github.io/Flutter-Smart-House/[Документация в формате HTML]
+* https://github.com/cummaz/Flutter-Smart-House/actions[Сборки и документ DOCX]
