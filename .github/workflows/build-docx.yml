@@ -1,0 +1,39 @@
+name: Build DOCX documentation
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-docx:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y asciidoctor pandoc
+
+      - name: Build DOCX
+        run: |
+          mkdir -p build
+          asciidoctor -b docbook5 -o build/document.xml index.adoc
+          pandoc build/document.xml \
+            -f docbook \
+            -t docx \
+            --resource-path=.:models:docs:build \
+            --toc \
+            -o build/Flutter-Smart-House.docx
+
+      - name: Upload DOCX
+        uses: actions/upload-artifact@v4
+        with:
+          name: Flutter-Smart-House-DOCX
+          path: build/Flutter-Smart-House.docx
