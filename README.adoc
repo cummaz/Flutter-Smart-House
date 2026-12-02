@@ -40,5 +40,5 @@
 
 * link:docs/requirements.html[Спецификация требований]
 * link:docs/architecture.html[Архитектурное решение]
-* link:models/README.html[Модели и макеты]
+* link:models/models.html[Модели и макеты]
 
