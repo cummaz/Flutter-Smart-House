@@ -45,12 +45,6 @@ Flutter-Smart-House/
 . Модели и макеты системы.
 . Проверка комплекта документации.
 
-== Документация проекта (работает на html)
-
-* link:docs/requirements.html[Спецификация требований]
-* link:docs/architecture.html[Архитектурное решение]
-* link:models/models.html[Модели и макеты]
-
 == Ссылки на документацию
 
 [cols="1,2,1,1",options="header"]
@@ -72,7 +66,7 @@ Flutter-Smart-House/
 
 |Модели и макеты
 |Модель целевого процесса и макет интерфейса.
-|link:models/README.adoc[Открыть]
-|https://cummaz.github.io/Flutter-Smart-House/models/README.html[Открыть]
+|link:models/models.adoc[Открыть]
+|https://cummaz.github.io/Flutter-Smart-House/models/models.html[Открыть]
 |===
 
