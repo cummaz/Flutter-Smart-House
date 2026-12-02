@@ -53,6 +53,13 @@ Flutter-Smart-House/
 
 == Ссылки на документацию
 
+[cols="1,2,1,1",options="header"]
+|===
+|Документ
+|Назначение
+|AsciiDoc
+|HTML
+
 |Спецификация требований
 |Требования и ограничения системы.
 |link:docs/requirements.adoc[Открыть]
