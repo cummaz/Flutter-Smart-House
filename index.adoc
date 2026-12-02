@@ -1,0 +1,20 @@
+= Flutter Smart House
+:lang: ru
+:toc:
+:toc-title: Содержание
+:sectnums:
+:imagesdir: models
+
+Практическая работа № 6. Документация как код.
+
+Тема T41. Создание приложения на Flutter для управления умным домом.
+
+:leveloffset: +1
+
+include::docs/requirements.adoc[]
+
+include::docs/architecture.adoc[]
+
+include::models/README.adoc[]
+
+:leveloffset: -1
