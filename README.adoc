@@ -72,4 +72,4 @@ Flutter-Smart-House/
 
 == Результаты сборки
 * https://cummaz.github.io/Flutter-Smart-House/[Документация в формате HTML]
-* https://github.com/cummaz/Flutter-Smart-House/actions[Сборки и документ DOCX]
+* https://github.com/cummaz/Flutter-Smart-House/actions/runs/46964557059[Сборки и документ DOCX]
