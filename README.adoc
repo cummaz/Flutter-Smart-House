@@ -30,7 +30,7 @@ Flutter-Smart-House/
 │   ├── requirements.adoc — спецификация требований
 │   └── architecture.adoc — архитектурное решение
 ├── models/               — модели и макеты
-│   ├── README.adoc       — описание моделей
+│   ├── models.adoc       — описание моделей
 │   └── to-be.png         — модель целевого процесса
 └── .github/
     └── workflows/
